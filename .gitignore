@@ -1,28 +1,15 @@
-# Gradle / Builds
 .gradle/
 build/
 **/build/
-
-# Android Studio / IntelliJ
 .idea/
 *.iml
 captures/
-
-# Local config & keys
 local.properties
 *.keystore
 *.jks
 keystore.properties
-
-# Logs
 *.log
-
-# APK / Bundles
 *.apk
 *.aab
-
-# Mac / OS
 .DS_Store
-
-# NDK / CMake cache
 .cxx/
