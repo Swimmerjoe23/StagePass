@@ -13,5 +13,7 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "StagePass"
-include(":app")
-// include(":driver-app") // when you add the driver module
+include(":shared")
+include(":passenger-app")
+include(":driver-app")
+include(":admin-app")

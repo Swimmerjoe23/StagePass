@@ -1,0 +1,3 @@
+-keep class com.stagepass.shared.model.** { *; }
+-keepclassmembers class com.stagepass.shared.model.** { *; }
+-keep class com.stagepass.shared.mpesa.model.** { *; }
